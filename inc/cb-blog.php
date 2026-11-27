@@ -120,3 +120,43 @@ function cb_post_nav()
         <?php
 
 }
+
+/**
+ * Google "Add as a preferred source" badge.
+ *
+ * Readers who mark the site as a preferred source see more of our content in
+ * Top Stories, and our content can carry a "preferred" badge in AI Overviews
+ * and AI Mode.
+ *
+ * Badge artwork is Google's official English asset, unmodified.
+ *
+ * @see https://developers.google.com/search/docs/appearance/preferred-sources
+ *
+ * @param string $classes Extra classes for the wrapper element.
+ * @return string
+ */
+function cb_preferred_source_badge( $classes = 'mb-4' ) {
+
+    $domain = 'expatriatehealthcare.com';
+    $alt    = 'Add as a preferred source on Google';
+    $base   = get_stylesheet_directory_uri() . '/img/google_preferred_source_badge_light_en';
+
+    ob_start();
+    ?>
+    <div class="preferred-source <?php echo esc_attr( $classes ); ?>">
+        <a href="https://www.google.com/preferences/source?q=<?php echo rawurlencode( $domain ); ?>"
+           target="_blank"
+           rel="noopener">
+            <img src="<?php echo esc_url( $base . '.png' ); ?>"
+                 srcset="<?php echo esc_url( $base . '.png' ); ?> 1x, <?php echo esc_url( $base . '@2x.png' ); ?> 2x"
+                 width="338"
+                 height="107"
+                 style="width:169px;max-width:100%;height:auto"
+                 alt="<?php echo esc_attr( $alt ); ?>"
+                 loading="lazy"
+                 decoding="async">
+        </a>
+    </div>
+    <?php
+    return ob_get_clean();
+}

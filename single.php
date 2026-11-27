@@ -29,6 +29,7 @@ $cats = implode(', ', $cats);
                     <span class="post__read"><time itemprop="timeRequired" datetime="PT<?=$time?>M"><?=$time?>m read</time></span>
                 </div>
                 <?=apply_filters('the_content',get_the_content())?>
+                <?=cb_preferred_source_badge('mt-4')?>
                 <div class="mt-4 px-4">
                     <?php cb_post_nav(); ?>
                 </div>
