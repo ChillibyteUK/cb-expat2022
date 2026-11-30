@@ -143,7 +143,7 @@ function cb_preferred_source_badge( $classes = 'mb-4' ) {
 
     ob_start();
     ?>
-    <div class="preferred-source <?php echo esc_attr( $classes ); ?>">
+    <div class="<?php echo esc_attr( trim( 'preferred-source ' . $classes ) ); ?>">
         <a href="https://www.google.com/preferences/source?q=<?php echo rawurlencode( $domain ); ?>"
            target="_blank"
            rel="noopener">

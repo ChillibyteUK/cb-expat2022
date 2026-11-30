@@ -23,12 +23,14 @@ $cats = implode(', ', $cats);
                 $time = estimate_reading_time_in_minutes(get_the_content(null, false, $p->ID), 200, true, false);
                 ?>
                 <h1 class="text--default"><?=get_the_title()?></h1>
-                <div class="post__meta">
-                    <span class="post__date"><?=get_the_date('jS F, Y')?></span> in
-                    <?=$cats?> &ndash;
-                    <span class="post__read"><time itemprop="timeRequired" datetime="PT<?=$time?>M"><?=$time?>m read</time></span>
+                <div class="post__meta d-flex flex-wrap align-items-center justify-content-between gap-2 pe-4">
+                    <span>
+                        <span class="post__date"><?=get_the_date('jS F, Y')?></span> in
+                        <?=$cats?> &ndash;
+                        <span class="post__read"><time itemprop="timeRequired" datetime="PT<?=$time?>M"><?=$time?>m read</time></span>
+                    </span>
+                    <?=cb_preferred_source_badge('')?>
                 </div>
-                <?=cb_preferred_source_badge('mt-3 mb-4')?>
                 <?=apply_filters('the_content',get_the_content())?>
                 <div class="mt-4 px-4">
                     <?php cb_post_nav(); ?>
