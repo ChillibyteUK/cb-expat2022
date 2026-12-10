@@ -1,5 +1,14 @@
-/* Single blog post components — expert reviewer panel.
+/* Single blog post components — Google preferred-source badge, expert reviewer panel.
    Standalone so it does not need a Sass rebuild of child-theme.css. */
+
+/* Badge artwork is a fixed raster, so the width sets the text size with it.
+   Below about 135px the second line stops being comfortably readable. */
+.preferred-source img {
+    display: block;
+    width: 145px;
+    max-width: 100%;
+    height: auto;
+}
 
 .reviewer {
     display: grid;
@@ -64,6 +73,10 @@
 
 /* Mobile: avatar sits beside the label, then name, role and bio run full width. */
 @media (max-width: 767.98px) {
+
+    .preferred-source img {
+        width: 132px;
+    }
 
     .reviewer {
         row-gap: 0.5rem;
