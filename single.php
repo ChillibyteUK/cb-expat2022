@@ -31,6 +31,7 @@ $cats = implode(', ', $cats);
                     </span>
                     <?=cb_preferred_source_badge('')?>
                 </div>
+                <?=cb_expert_reviewer_box('mb-4')?>
                 <?=apply_filters('the_content',get_the_content())?>
                 <div class="mt-4 px-4">
                     <?php cb_post_nav(); ?>

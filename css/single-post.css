@@ -1,0 +1,111 @@
+/* Single blog post components — expert reviewer panel.
+   Standalone so it does not need a Sass rebuild of child-theme.css. */
+
+.reviewer {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    column-gap: 1rem;
+    row-gap: 0.15rem;
+    align-items: start;
+    padding: 1rem 1.25rem;
+    background: #eef3fa;
+    border-radius: 0.5rem;
+}
+
+.reviewer__avatar {
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.reviewer__label,
+.reviewer__who,
+.reviewer__bio {
+    grid-column: 2;
+    margin: 0;
+}
+
+.reviewer__label {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: #1a5093;
+}
+
+.reviewer__label svg {
+    width: 1.05em;
+    height: 1.05em;
+    flex: none;
+}
+
+.reviewer__who {
+    font-size: 0.9rem;
+    color: #676b75;
+}
+
+.reviewer__name {
+    font-weight: 700;
+    color: #1a5093;
+}
+
+.reviewer__bio {
+    margin-top: 0.3rem;
+    font-size: 0.8rem;
+    line-height: 1.45;
+    color: #676b75;
+}
+
+/* Mobile: avatar sits beside the label, then name, role and bio run full width. */
+@media (max-width: 767.98px) {
+
+    .reviewer {
+        row-gap: 0.5rem;
+        padding: 1.1rem;
+    }
+
+    .reviewer__avatar {
+        grid-row: 1;
+        width: 64px;
+        height: 64px;
+        align-self: center;
+    }
+
+    .reviewer__label {
+        align-self: center;
+        font-size: 0.75rem;
+    }
+
+    .reviewer__who,
+    .reviewer__bio {
+        grid-column: 1 / -1;
+    }
+
+    .reviewer__who {
+        font-size: 1rem;
+    }
+
+    .reviewer__name {
+        display: block;
+        font-size: 1.2rem;
+    }
+
+    .reviewer__sep {
+        display: none;
+    }
+
+    .reviewer__role {
+        display: block;
+    }
+
+    .reviewer__bio {
+        margin-top: 0;
+        font-size: 0.9rem;
+    }
+}

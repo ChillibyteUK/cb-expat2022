@@ -45,6 +45,10 @@ function theme_enqueue_styles() {
 	//wp_enqueue_style( 'font-awesome-v4', 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/fontawesome.min.css', array(), $the_theme->get( 'Version' ) );
 	//wp_enqueue_style( 'font-awesome-v4-brands', 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/brands.min.css', array(), $the_theme->get( 'Version' ) );
 	
+	if ( is_singular( 'post' ) ) {
+		wp_enqueue_style( 'cb-single-post', get_stylesheet_directory_uri() . '/css/single-post.css', array( 'child-understrap-styles' ), $the_theme->get( 'Version' ) );
+	}
+
 	wp_enqueue_script( 'jquery' );
 	wp_enqueue_script( 'child-understrap-scripts', get_stylesheet_directory_uri() . $theme_scripts, array(), $the_theme->get( 'Version' ), true );
 
