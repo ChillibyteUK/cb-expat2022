@@ -7,7 +7,7 @@
                 if (get_sub_field('image')) {
                     ?>
             <div class="col-md-4">
-                <img src="<?=wp_get_attachment_image_url(get_sub_field('image'),'large')?>" class="rounded-5">
+                <?=cb_img(get_sub_field('image'),'large','rounded-5','(max-width: 767.98px) 100vw, 33vw')?>
             </div>
             <div class="col-md-6 d-flex flex-column justify-content-center">
                     <?php

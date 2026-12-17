@@ -25,7 +25,7 @@ $theme = 'black';
             if ($img) {
             ?>
                 <div class="logo_hover">
-                    <div class="logo_1"><img src="<?=$img[0]?>" width="<?=$img[1]?>" height="<?=$img[2]?>" class="img-fluid ms-auto me-auto"></div>
+                    <div class="logo_1"><?=cb_img($logo['image'], 'medium', 'img-fluid ms-auto me-auto', '90px')?></div>
                     <!-- <div class="logo_2"><img src="<?=$image_hover[0]?>" width="<?=$image_hover[1]?>" height="<?=$image_hover[2]?>" class="img-fluid ms-auto me-auto"></div> -->
                 </div>
             <?php

@@ -18,7 +18,7 @@ if( have_rows('benefit') ):
                         $image = get_sub_field('icon');
                         if( !empty( $image ) ) {
                             ?>
-                        <img src="<?=esc_url($image['url'])?>" alt="<?=esc_attr($image['alt'])?>" class="card-img-top img-fluid benefit_icon" />
+                        <?=cb_img($image, 'medium', 'card-img-top img-fluid benefit_icon', '61px')?>
                             <?php
                         }
                         ?>

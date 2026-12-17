@@ -44,7 +44,7 @@ if (get_field('padding')) {
             <?php endif; ?>
 
             <div class="col-lg-6 text_image__image text-center mb-5 mb-lg-0 align-self-center text_image__image_col <?= esc_attr($order_image); ?>">
-                <img src="<?= esc_url(wp_get_attachment_image_url(get_field('image'), 'large')); ?>" class="img-fluid rounded-5">
+                <?= cb_img(get_field('image'), 'large', 'img-fluid rounded-5', '(max-width: 991.98px) 100vw, 50vw'); ?>
 
                 <?php if (get_field('key_features')): ?>
                     <div class="key_features card rounded-5 <?= esc_attr($features); ?>">

@@ -16,7 +16,7 @@ $theme = get_field('page_theme',get_the_ID());
                     $image = get_sub_field('image');
                     if( !empty( $image ) ) {
                         ?>
-                    <img src="<?php echo esc_url($image['url']); ?>" alt="<?php echo esc_attr($image['alt']); ?>" class="card-img-top img-fluid rounded" />
+                    <?php echo cb_img($image, 'large', 'card-img-top img-fluid rounded', '(max-width: 767.98px) 100vw, (max-width: 1199.98px) 50vw, 25vw'); ?>
                         <?php
                     }
                     ?>

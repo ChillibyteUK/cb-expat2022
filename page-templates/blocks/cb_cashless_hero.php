@@ -17,7 +17,7 @@
                 </div>
             </div>
             <div class="col-lg-4 mb-4 d-flex justify-content-center align-items-center">
-                <img src="<?=wp_get_attachment_image_url(get_field('image'),'full')?>" class="img-fluid">
+                <?=cb_img(get_field('image'),'large','img-fluid','(max-width: 991.98px) 100vw, 33vw')?>
             </div>
         </div>
     </div>

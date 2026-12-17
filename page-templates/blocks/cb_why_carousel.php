@@ -20,7 +20,7 @@
                         ?>
                     <div class="pb-2 h-100">
                         <div class="card h-100 p-4 rounded-5 m-2">
-                            <img class="mb-4 why_slick__icon" src="<?=wp_get_attachment_image_url($img,'full')?>">
+                            <?=cb_img($img,'medium','mb-4 why_slick__icon','95px')?>
                             <h3 class="fw-bold text-black mb-2 fs-6"><?=get_sub_field('cb_why_carousel_title')?></h3>
                             <?=get_sub_field('cb_why_carousel_text')?>
                         </div>

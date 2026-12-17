@@ -16,7 +16,7 @@ $image = get_sub_field('logo');
 if( !empty( $image ) ) {
 ?>
                 <div class="px-5 my-3 mb-4 text-center">
-                    <img src="<?php echo esc_url($image['url']); ?>" alt="<?php echo esc_attr($image['alt']); ?>" class="card-img-top img-fluid cb_statistic_img" />
+                    <?php echo cb_img($image, 'medium', 'card-img-top img-fluid cb_statistic_img', '80px'); ?>
                 </div>
 <?php
 }

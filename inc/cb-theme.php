@@ -8,6 +8,7 @@ require_once CB_THEME_DIR . '/inc/cb-blog.php';
 require_once CB_THEME_DIR . '/inc/cb-blocks.php';
 require_once CB_THEME_DIR . '/inc/cb-brokers.php';
 require_once CB_THEME_DIR . '/inc/cb-reviewer.php';
+require_once CB_THEME_DIR . '/inc/cb-images.php';
 
 
 if (function_exists('acf_add_options_page')) {

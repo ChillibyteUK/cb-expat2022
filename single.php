@@ -17,7 +17,7 @@ $cats = implode(', ', $cats);
                 <?php
                 if (get_the_post_thumbnail_url(get_the_ID())) {
                     ?>
-                    <img src="<?=get_the_post_thumbnail_url(get_the_ID(),'large')?>" class="post__image">
+                    <?=cb_img(get_post_thumbnail_id(),'large','post__image','(max-width: 767.98px) 100vw, 66vw')?>
                     <?php
                 }
                 $time = estimate_reading_time_in_minutes(get_the_content(null, false, $p->ID), 200, true, false);

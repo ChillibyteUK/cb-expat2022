@@ -230,8 +230,18 @@ function get_country_guides_by_country( $country_name ) {
 function srg_logo_shortcode() {
     $logo_url = 'https://www.expatriatehealthcare.com/wp-content/uploads/2025/10/SRG-Group-White-scaled.png';
 
-    return '<a href="https://specialistrisk.com/" target="_blank"><img src="' . esc_url( $logo_url ) . '" alt="SRG Logo" 
-        class="img-fluid mx-auto d-block d-sm-inline float-sm-end ms-sm-3 mb-3 srg-logo" /></a>';
+    $classes = 'img-fluid mx-auto d-block d-sm-inline float-sm-end ms-sm-3 mb-3 srg-logo';
+
+    // Resolve the upload to an attachment so the logo gets srcset. The URL is
+    // absolute to production, so this finds nothing on other environments;
+    // fall back to the plain tag there.
+    $img = cb_img( $logo_url, 'medium', $classes, '200px' );
+
+    if ( ! $img ) {
+        $img = '<img src="' . esc_url( $logo_url ) . '" alt="SRG Logo" class="' . esc_attr( $classes ) . '" />';
+    }
+
+    return '<a href="https://specialistrisk.com/" target="_blank">' . $img . '</a>';
 }
 add_shortcode( 'srg_logo', 'srg_logo_shortcode' );
 

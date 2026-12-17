@@ -72,7 +72,7 @@ foreach ($continents as $c) {
                 <div class="mb-4"><?=apply_filters('the_content',$c->description)?></div>
             </div>
             <div class="col-lg-5 text-center">
-                <img src="<?=wp_get_attachment_image_url(get_field('image',$c),'large')?>" class="rounded-5">
+                <?=cb_img(get_field('image',$c),'large','rounded-5','(max-width: 991.98px) 100vw, 40vw')?>
             </div>
         </div>
         <div class="row g-4 mb-5">

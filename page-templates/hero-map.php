@@ -275,7 +275,7 @@ $cc = 'XX';
             </div>
             <div class="mb-4 col-12"><?=get_field('pre_table_content')?></div>
             <div class="mb-4 col-4 mt-auto">
-                <img src="<?=get_the_post_thumbnail_url(get_the_ID(), 'full' )?>" class="img-fluid">
+                <?=cb_img(get_post_thumbnail_id(),'large','img-fluid','33vw')?>
             </div>
             <div class="mb-4 col-8">
                 <table class="table table-sm">
