@@ -18,7 +18,7 @@
             <div class="col-lg-4">
                 <select class="form-select jumpSelect mb-3" aria-label="Jump to continent">
                     <option selected>Jump to continent...</option>
-    <?
+    <?php
     $continents = get_terms(array(
             'taxonomy' => 'continent',
             'hide_empty' => false
@@ -39,7 +39,7 @@
             <div class="col-lg-4">
                 <select class="form-select jumpSelect mb-3" aria-label="Jump to continent">
                     <option selected>Jump to country...</option>
-    <?
+    <?php
             foreach ($cc as $c) {
                 $sanitized = preg_replace( '/[^a-zA-Z0-9]/', '', $c );
             ?>
