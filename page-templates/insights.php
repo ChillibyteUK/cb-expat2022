@@ -148,7 +148,7 @@ foreach (get_categories() as $c) {
         <div class="shadow rounded-5 p-5">
             <div class="row">
                 <div class="col-md-6">
-                    <img src="<?=get_stylesheet_directory_uri()?>/img/map.png">
+                    <img src="<?=get_stylesheet_directory_uri()?>/img/map.png" alt="" width="1022" height="500">
                 </div>
                 <div class="col-md-6">
                     <h2 class="text-black">Country Guides</h2>

@@ -55,7 +55,7 @@ $tabs = array(
 											</div>
 											<div class="col-4 align-items-stretch d-flex">
 												<div class="big_readmore d-flex w-100 justify-content-center align-items-center rounded-5">
-													<img src="<?=get_stylesheet_directory_uri()?>/img/arrow-right--white.svg" class="img-fluid">
+													<img src="<?=get_stylesheet_directory_uri()?>/img/arrow-right--white.svg" alt="" width="37" height="27" class="img-fluid">
 												</div>
 											</div>
 										</div>

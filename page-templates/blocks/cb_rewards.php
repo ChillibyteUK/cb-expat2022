@@ -17,9 +17,9 @@
             <thead>
             <tr>
                 <th scope="col" class="text--health border-0">Claim Free Period</th>
-                <th scope="col" class="border-0 text-center"><img src="/wp-content/uploads/2022/04/primary.png" style="max-width: 150px;"></th>
-                <th scope="col" class="border-0 text-center"><img src="/wp-content/uploads/2022/04/primary_plus.png" style="max-width: 150px;"></th>
-                <th scope="col" class="border-0 text-center"><img src="/wp-content/uploads/2022/04/select.png" style="max-width: 150px;"></th>
+                <th scope="col" class="border-0 text-center"><img src="/wp-content/uploads/2022/04/primary.png" alt="Primary" width="289" height="105" style="max-width: 150px;"></th>
+                <th scope="col" class="border-0 text-center"><img src="/wp-content/uploads/2022/04/primary_plus.png" alt="Primary Plus" width="289" height="105" style="max-width: 150px;"></th>
+                <th scope="col" class="border-0 text-center"><img src="/wp-content/uploads/2022/04/select.png" alt="Select" width="289" height="105" style="max-width: 150px;"></th>
             </tr>
             </thead>
             <tbody>

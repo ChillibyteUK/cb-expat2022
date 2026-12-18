@@ -12,16 +12,16 @@
                 <tr>
                     <th>&nbsp;</th>
                     <th>
-                        <img src="<?=get_stylesheet_directory_uri()?>/img/logo--select.svg" alt="Select">
+                        <img src="<?=get_stylesheet_directory_uri()?>/img/logo--select.svg" alt="Select" width="474" height="138">
                     </th>
                     <th>
-                        <img src="<?=get_stylesheet_directory_uri()?>/img/logo--primary_plus.svg" alt="Primary+">
+                        <img src="<?=get_stylesheet_directory_uri()?>/img/logo--primary_plus.svg" alt="Primary+" width="466" height="134">
                     </th>
                     <th>
-                        <img src="/wp-content/uploads/2023/05/primary_plus_lite.png" alt="Primary+lite">
+                        <img src="/wp-content/uploads/2023/05/primary_plus_lite.png" alt="Primary+lite" width="300" height="86">
                     </th>
                     <th>
-                        <img src="<?=get_stylesheet_directory_uri()?>/img/logo--primary.svg" alt="Primary">
+                        <img src="<?=get_stylesheet_directory_uri()?>/img/logo--primary.svg" alt="Primary" width="474" height="138">
                     </th>
                 </tr>
             </thead>
@@ -55,38 +55,38 @@
         </tr>
                 <tr>
             <td>Private Hospital Bed</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
         </tr>
                 <tr>
             <td>Surgeries, Anaesthetists’ fees, Operating Theatre, Specialist, Physician and Nursing Fees, Intensive Care.</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
         </tr>
                 <tr>
             <td>Prescribed Medicine and Drugs</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
         </tr>
                 <tr>
             <td>Diagnostic Tests and Procedures (including MRI, CAT, PET)</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
         </tr>
                 <tr>
             <td>Oncology/Cancer Treatment</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
         </tr>
                 <tr>
             <td>Psychiatric</td>
@@ -118,17 +118,17 @@
         </tr>
                 <tr>
             <td>Parent Accommodation</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
         </tr>
                 <tr>
             <td>Second Opinion for Surgery</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
         </tr>
                 <tr>
             <td>Organ Transplant</td>
@@ -143,22 +143,22 @@
     </tbody><tbody class="accordion-body collapse show" id="c_UmiTDHss">
                 <tr>
             <td>Family doctor, GP, Specialist and Physician consultations fees; including outpatient surgeries</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td class="border-bottom-0"><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td class="border-bottom-0"><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td class="border-bottom-0"><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td class="border-bottom-0"><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
         </tr>
                 <tr>
             <td>Prescribed Medicine and Drugs</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
             <td rowspan="2" class="align-middle border-bottom-0">Outpatient benefits capped at €/£/$1000</td>
             <td rowspan="4" class="align-middle">for pre-hospitalisation and then for 60 days following a valid hospitalisation</td>
         </tr>
                 <tr>
             <td>Diagnostic Tests and Procedures (including MRI, CAT, PET)</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
         </tr>
                 <tr>
             <td>Physiotherapy &amp; Alternative Medicine</td>
@@ -173,10 +173,10 @@
         </tr>
                 <tr>
             <td>Oncology/Cancer Treatment</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
         </tr>
                 <tr>
             <td>Psychiatric</td>
@@ -191,17 +191,17 @@
     </tbody><tbody class="accordion-body collapse show" id="c_l7qKQK10">
                 <tr>
             <td>Emergency Medical Transportation</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
         </tr>
                 <tr>
             <td>Local Ambulance</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
         </tr>
         <tr>
             <td class="border-0">Expenses for accompanying Dependent</td>
@@ -212,10 +212,10 @@
         </tr>
         <tr>
             <td class="border-0">&nbsp;&nbsp;&nbsp;&nbsp;Travel</td>
-            <td class="border-0"><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td class="border-0"><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td class="border-0"><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td class="border-0"><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td class="border-0"><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td class="border-0"><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td class="border-0"><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td class="border-0"><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
         </tr>
         <tr>
             <td>&nbsp;&nbsp;&nbsp;&nbsp;Accommodation &amp; Subsistence</td>
@@ -233,10 +233,10 @@
         </tr>
         <tr>
             <td>Compassionate Travel</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
         </tr>
                 <tr>
             <td>Family Compassionate Travel</td>
@@ -321,10 +321,10 @@
     </tbody><tbody class="accordion-body collapse show" id="c_NDTqgGvA">
                 <tr>
             <td>Accidental Emergency Dental Treatment</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus.png?v=2" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary_plus_lite.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_primary.png?v=1" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
         </tr>
                 <tr>
             <td>Routine Dental Treatment</td>
@@ -374,34 +374,34 @@
         </tr>
                 <tr>
             <td>Travel Vaccinations</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
             <td></td>
             <td></td>
             <td></td>
         </tr>
                 <tr>
             <td>Cervical Smears</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
             <td></td>
             <td></td>
             <td></td>
         </tr>
                 <tr>
             <td>Mammograms</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
             <td></td>
             <td></td>
             <td></td>
         </tr>
                 <tr>
             <td>Prostate Cancer Screening</td>
-            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"></td>
+            <td><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"></td>
             <td></td>
             <td></td>
             <td></td>
         </tr>
         </tbody>        <tbody><tr>
-            <td colspan="5"><small><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" class="img-fluid" style="max-width: 25px;"> = 100% refund to policy annual maximum aggregate, * = Excludes costs incurred in first 12 months</small></td>
+            <td colspan="5"><small><img decoding="async" src="https://www.expatriatehealthcare.com/wp-content/themes/cb-expat2022/img/tick_select.png" alt="Yes" width="48" height="48" class="img-fluid" style="max-width: 25px;"> = 100% refund to policy annual maximum aggregate, * = Excludes costs incurred in first 12 months</small></td>
         </tr>
             </tbody>
 <?php

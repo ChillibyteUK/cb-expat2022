@@ -42,7 +42,7 @@ $cats = implode(', ', $cats);
                 <div class="mb-4"><?=recent_posts(get_the_ID())?></div>
                 <div class="h3 text--default">Country Guides</div>
                 <div class="mb-4">
-                    <img src="<?=get_stylesheet_directory_uri()?>/img/map.png" class="d-flex w-75 mb-3">
+                    <img src="<?=get_stylesheet_directory_uri()?>/img/map.png" alt="" width="1022" height="500" class="d-flex w-75 mb-3">
                     <a href="/country-facts/" class="btn btn-default more">View all Country Guides</a>
                 </div>
                 <div class="h3 text--default">Stay Connected</div>

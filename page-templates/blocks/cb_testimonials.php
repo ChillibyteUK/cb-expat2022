@@ -46,9 +46,9 @@ $ppp = get_field('max_num');
                     </div>
 
                     <div class="appendDots d-flex">
-                        <img src="<?=get_stylesheet_directory_uri()?>/img/prev.svg" alt="Previous" class="prevArrow" id="tstPrev">
+                        <img src="<?=get_stylesheet_directory_uri()?>/img/prev.svg" alt="Previous" width="22" height="22" class="prevArrow" id="tstPrev">
                         <div class="appendDots" id="tstDots"></div>
-                        <img src="<?=get_stylesheet_directory_uri()?>/img/next.svg" alt="Next" class="nextArrow" id="tstNext">
+                        <img src="<?=get_stylesheet_directory_uri()?>/img/next.svg" alt="Next" width="22" height="22" class="nextArrow" id="tstNext">
                     </div>
 
                 <?php

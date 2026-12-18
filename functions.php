@@ -238,7 +238,7 @@ function srg_logo_shortcode() {
     $img = cb_img( $logo_url, 'medium', $classes, '200px' );
 
     if ( ! $img ) {
-        $img = '<img src="' . esc_url( $logo_url ) . '" alt="SRG Logo" class="' . esc_attr( $classes ) . '" />';
+        $img = '<img src="' . esc_url( $logo_url ) . '" alt="SRG Logo" width="2560" height="408" class="' . esc_attr( $classes ) . '" />';
     }
 
     return '<a href="https://specialistrisk.com/" target="_blank">' . $img . '</a>';

@@ -114,7 +114,7 @@ if ( is_front_page() ) {
 			
 			<div class="col-md-3">
 				<div class="col mb-4">
-					<img src="<?= esc_url( get_stylesheet_directory_uri() . '/img/Expatriate_WHITE.svg' ); ?>" class="img-fluid footer-img" alt="expatriate group">
+					<img src="<?= esc_url( get_stylesheet_directory_uri() . '/img/Expatriate_WHITE.svg' ); ?>" width="825" height="240" class="img-fluid footer-img" alt="expatriate group">
 				</div>
 				<div class="col mb-3">
 					<?= do_shortcode( '[social_fb_icon]' ); ?>

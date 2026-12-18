@@ -6,9 +6,9 @@
                 <h2><?=get_field('cb_why_carousel_title')?></h2>
                 <div class="mb-4"><?=get_field('cb_why_carousel_text')?></div>
                 <div class="appendDots d-flex">
-                    <img src="<?=get_stylesheet_directory_uri()?>/img/prev.svg" alt="Previous" class="prevArrow" id="whyPrev">
+                    <img src="<?=get_stylesheet_directory_uri()?>/img/prev.svg" alt="Previous" width="22" height="22" class="prevArrow" id="whyPrev">
                     <div class="appendDots" id="whyDots"></div>
-                    <img src="<?=get_stylesheet_directory_uri()?>/img/next.svg" alt="Next" class="nextArrow" id="whyNext">
+                    <img src="<?=get_stylesheet_directory_uri()?>/img/next.svg" alt="Next" width="22" height="22" class="nextArrow" id="whyNext">
                 </div>
             </div>
             <div class="col-lg-8">
