@@ -60,14 +60,14 @@
                         <td class="col-3"><?=$h['address']?></td>
                         <td class="col-2"><?=$h['tel']?></td>
                         <td class="col-2"><?=$h['fax']?></td>
-                        <td class="col-2"><a href="https://<?=$h['web']?>" target="_blank" rel="noopener nofollow"><?=$h['web']?></a></td>
+                        <td class="col-2"><?php if ( '' !== trim( (string) $h['web'] ) ) { ?><a href="https://<?=$h['web']?>" target="_blank" rel="noopener nofollow"><?=$h['web']?></a><?php } ?></td>
                     </tr>
                         <?php
                     }
                     ?>
                 </table>
             </div>
-            <div class="text-end"><a href="#top"><i class="fa fa-arrow-up"></i></a></div>
+            <div class="text-end"><a href="#top" aria-label="Back to top"><i class="fa fa-arrow-up" aria-hidden="true"></i></a></div>
                 <?php
             }
             $active = '';

@@ -235,10 +235,10 @@ function srg_logo_shortcode() {
     // Resolve the upload to an attachment so the logo gets srcset. The URL is
     // absolute to production, so this finds nothing on other environments;
     // fall back to the plain tag there.
-    $img = cb_img( $logo_url, 'medium', $classes, '200px' );
+    $img = cb_img( $logo_url, 'medium', $classes, '200px', array( 'alt' => 'Specialist Risk Group' ) );
 
     if ( ! $img ) {
-        $img = '<img src="' . esc_url( $logo_url ) . '" alt="SRG Logo" width="2560" height="408" class="' . esc_attr( $classes ) . '" />';
+        $img = '<img src="' . esc_url( $logo_url ) . '" alt="Specialist Risk Group" width="2560" height="408" class="' . esc_attr( $classes ) . '" />';
     }
 
     return '<a href="https://specialistrisk.com/" target="_blank">' . $img . '</a>';
